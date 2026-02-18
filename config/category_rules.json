@@ -1,0 +1,9 @@
+{
+  "TESCO": "Groceries",
+  "SAINSBURY": "Groceries",
+  "SHELL": "Fuel",
+  "UBER": "Transport",
+  "HMRC": "Tax",
+  "PAYROLL": "Salary",
+  "AMAZON": "Shopping"
+}
